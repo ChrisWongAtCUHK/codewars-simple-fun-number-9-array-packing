@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "myjinxin", "myjinxin\myjinxin.csproj", "{1A5E0C62-30E9-46CC-99A5-96AAB6FF2384}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "myjinxin.Tests", "myjinxin.Tests\myjinxin.Tests.csproj", "{36C202B1-13F5-497B-B43C-8ABF3991AAD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A5E0C62-30E9-46CC-99A5-96AAB6FF2384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A5E0C62-30E9-46CC-99A5-96AAB6FF2384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A5E0C62-30E9-46CC-99A5-96AAB6FF2384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A5E0C62-30E9-46CC-99A5-96AAB6FF2384}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36C202B1-13F5-497B-B43C-8ABF3991AAD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36C202B1-13F5-497B-B43C-8ABF3991AAD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36C202B1-13F5-497B-B43C-8ABF3991AAD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36C202B1-13F5-497B-B43C-8ABF3991AAD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
