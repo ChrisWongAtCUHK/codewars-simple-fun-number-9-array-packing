@@ -15,6 +15,5 @@ public class myjinxin
         Assert.That(kata.ArrayPacking(new int[] { 24, 85, 0 }), Is.EqualTo(21784), "For a = [24, 85, 0]");
 
         Assert.That(kata.ArrayPacking(new int[] { 23, 45, 39 }), Is.EqualTo(2567447), "For a = [23, 45, 39]");
-
     }
 }
