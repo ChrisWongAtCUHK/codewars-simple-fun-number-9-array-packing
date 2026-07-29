@@ -1,0 +1,1 @@
+# [Simple Fun #9: Array Packing](https://www.codewars.com/kata/588453ea56daa4af920000ca/solutions/csharp)
